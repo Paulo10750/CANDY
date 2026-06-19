@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candy Magic | O Mundo Mais Doce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            
+            <a href="#" class="logo-box">
+                <img src="https://placehold.co/40x40/ff4081/ffffff?text=🍭" alt="Ícone Candy Magic" class="logo-icon">
+                <span class="logo-texto">Candy<span>Magic</span></span>
+            </a>
+            
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <svg class="profile-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/>
+                    <path d="M4 20C4 16.6863 6.68629 14 10 14H14C17.3137 14 20 16.6863 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </label>
+
+            <nav class="nav-menu">
+                <a href="#inicio">Início</a>
+                <a href="#categorias">Categorias</a>
+                <a href="#cardapio">Nossos Doces</a>
+                <a href="#sacola">Fazer Pedido</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <h1>Descubra a mágica em forma de doce! 🍩✨</h1>
+                <p>Os doces mais coloridos, recheados e divertidos do universo direto na sua casa.</p>
+                <a href="#cardapio" class="btn">Explorar Doces</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="categorias" class="categorias-secao">
+        <div class="container">
+            <div class="categorias-scroll">
+                <div class="categoria-item">
+                    <div class="cat-circle">🍩</div>
+                    <span>Donuts</span>
+                </div>
+                <div class="categoria-item">
+                    <div class="cat-circle">🍿</div>
+                    <span>Gourmet</span>
+                </div>
+                <div class="categoria-item">
+                    <div class="cat-circle">🍬</div>
+                    <span>Balas Fini</span>
+                </div>
+                <div class="categoria-item">
+                    <div class="cat-circle">🧁</div>
+                    <span>Cupcakes</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio" class="produtos">
+        <div class="container">
+            <h2 class="section-title">Nosso Cardápio Mágico</h2>
+            <p class="section-subtitle">Escolha suas delícias favoritas</p>
+            
+            <div class="grid-produtos">
+                <article class="card">
+                    <span class="card-badge" style="background-color: #ff4081;">Mais Colorido</span>
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?q=80&w=500" alt="Donut Rainbow" class="produto-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Donut Rainbow Magic</h3>
+                        <p class="desc-produto">Massa super fofinha com cobertura de chocolate rosa e granulados coloridos crocantes.</p>
+                        <div class="card-footer">
+                            <span class="preco">R$ 12,00</span>
+                            <a href="#sacola" class="add-icon">+</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <span class="card-badge" style="background-color: #00e5ff;">Artesanal</span>
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=500" alt="Cupcake de Morango" class="produto-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Cupcake Sweet Heart</h3>
+                        <p class="desc-produto">Cupcake de baunilha recheado com geleia de morango e topo de chantilly cremoso.</p>
+                        <div class="card-footer">
+                            <span class="preco">R$ 14,50</span>
+                            <a href="#sacola" class="add-icon">+</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <span class="card-badge" style="background-color: #ffea00; color: #000;">Explosão</span>
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1581798459219-318e76aecc7b?q=80&w=500" alt="Pipoca Ninho" class="produto-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Pipoca Leite Ninho Trufada</h3>
+                        <p class="desc-produto">Pipoca gourmet coberta com chocolate branco e envolvida em muito Leite Ninho original.</p>
+                        <div class="card-footer">
+                            <span class="preco">R$ 16,00</span>
+                            <a href="#sacola" class="add-icon">+</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <span class="card-badge" style="background-color: #aa00ff;">Neon</span>
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1548848221-0c2e497ed557?q=80&w=500" alt="Macarons" class="produto-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Trio Macarons Galaxy</h3>
+                        <p class="desc-produto">Três macarons franceses crocantes por fora e macios por dentro, nos sabores mirtilo, baunilha e framboesa.</p>
+                        <div class="card-footer">
+                            <span class="preco">R$ 18,00</span>
+                            <a href="#sacola" class="add-icon">+</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <span class="card-badge" style="background-color: #ff4081;">Gigante</span>
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1535141192574-5d4897c13636?q=80&w=500" alt="Cookies de M&M" class="produto-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Mega Cookie M&M's</h3>
+                        <p class="desc-produto">Cookie americano gigante com gotas de chocolate nobre e recheado de confetes coloridos.</p>
+                        <div class="card-footer">
+                            <span class="preco">R$ 11,00</span>
+                            <a href="#sacola" class="add-icon">+</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <span class="card-badge" style="background-color: #00e5ff;">Queridinho</span>
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1516685018646-549198525c1b?q=80&w=500" alt="Brownie com Nutella" class="produto-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Brownie Magic Nutella</h3>
+                        <p class="desc-produto">Brownie super molhadinho e denso, coberto com uma camada generosa de Nutella pura.</p>
+                        <div class="card-footer">
+                            <span class="preco">R$ 15,00</span>
+                            <a href="#sacola" class="add-icon">+</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <span class="card-badge" style="background-color: #aa00ff;">Azedinho</span>
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1505576391880-b3f9d713cc4f?q=80&w=500" alt="Algodão Doce" class="produto-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Nuvem de Algodão Doce</h3>
+                        <p class="desc-produto">Pote gigante com camadas de algodão doce azul e rosa com sabor surpresa de chiclete.</p>
+                        <div class="card-footer">
+                            <span class="preco">R$ 9,50</span>
+                            <a href="#sacola" class="add-icon">+</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <span class="card-badge" style="background-color: #ffea00; color: #000;">Novidade</span>
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=500" alt="Churros Cup" class="produto-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Mini Churros no Cone</h3>
+                        <p class="desc-produto">8 mini churros fritos sequinhos passados no açúcar e canela, acompanhados de doce de leite.</p>
+                        <div class="card-footer">
+                            <span class="preco">R$ 13,90</span>
+                            <a href="#sacola" class="add-icon">+</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="sacola" class="contato">
+        <div class="container">
+            <div class="contato-box">
+                <h2>Monte sua Sacola Mágica 🍭</h2>
+                <p>Selecione quantos doces quiser levar na sua aventura de hoje!</p>
+                
+                <form class="form-contato" action="#inicio" method="GET">
+                    <div class="form-group">
+                        <label for="nome">Seu Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome do aventureiro do açúcar" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="label-titulo">Escolha seus Doces (Marque quantos quiser):</label>
+                        
+                        <div class="checkbox-container">
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="doce" value="donut">
+                                <span class="custom-checkbox"></span>
+                                Donut Rainbow Magic
+                            </label>
+
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="doce" value="cupcake">
+                                <span class="custom-checkbox"></span>
+                                Cupcake Sweet Heart
+                            </label>
+
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="doce" value="pipoca">
+                                <span class="custom-checkbox"></span>
+                                Pipoca Leite Ninho Trufada
+                            </label>
+
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="doce" value="macarons">
+                                <span class="custom-checkbox"></span>
+                                Trio Macarons Galaxy
+                            </label>
+
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="doce" value="cookie">
+                                <span class="custom-checkbox"></span>
+                                Mega Cookie M&M's
+                            </label>
+
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="doce" value="brownie">
+                                <span class="custom-checkbox"></span>
+                                Brownie Magic Nutella
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Instruções de Entrega ou Recado:</label>
+                        <textarea id="mensagem" name="mensagem" rows="3" placeholder="Ex: Capricha no granulado, embrulhar para presente..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-block">Finalizar Pedido Doce</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Candy Magic - O Mundo Mais Doce. Todos os direitos reservados.</p>
+            <p style="font-size: 0.75rem; color: #ff4081; margin-top: 5px;">Nome da pasta para envio: avaliacao-04-seuNome-suaTurma.zip</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
+
